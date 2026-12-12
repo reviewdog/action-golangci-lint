@@ -160,7 +160,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: reviewdog/action-actionlint@v1.85.0
+      - uses: reviewdog/action-actionlint@v1.85.1
 
   eslint:
     runs-on: ubuntu-latest
