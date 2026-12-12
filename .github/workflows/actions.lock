@@ -20,7 +20,7 @@ workflows:
     '.github/workflows/reviewdog.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.2.0'
-        - 'reviewdog/action-actionlint@v1.85.0'
+        - 'reviewdog/action-actionlint@v1.85.1'
         - 'reviewdog/action-eslint@v1.37.0'
     '.github/workflows/test.yml':
         - 'actions/checkout@v7.0.1'
@@ -61,9 +61,9 @@ dependencies:
         commit: 'sha1-7d2c558640ea49e798d46539536190aff8c18715'
         owner_id: 3797062
         repo_id: 225328382
-    'reviewdog/action-actionlint@v1.85.0':
-        ref: 'v1.85.0'
-        commit: 'sha1-21b0d2b49e827194ccb5d015624c00b5a84c093b'
+    'reviewdog/action-actionlint@v1.85.1':
+        ref: 'v1.85.1'
+        commit: 'sha1-63472f129a96809089d4399247e62e489ab2d3ec'
         owner_id: 48765237
         repo_id: 385059686
     'reviewdog/action-eslint@v1.37.0':
